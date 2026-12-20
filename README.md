@@ -1,5 +1,13 @@
 # sum-ocr-mark
 
+> [!IMPORTANT]
+> **Development has moved to [Zotero PDF Toolkit](https://github.com/chemysterium/zotero-pdf-toolkit).**
+> This project is no longer maintained. No further updates or bug fixes are planned here.
+>
+> For scans, select **Searchable PDF (add text layer only)**. Choose **Save a searchable copy** to keep your original PDF. For standalone images, create a PDF first.
+>
+> [Installation and setup](https://github.com/chemysterium/zotero-pdf-toolkit#getting-started) · [Report an issue with the toolkit](https://github.com/chemysterium/zotero-pdf-toolkit/issues)
+
 Summarize documents, or export their text as Markdown, using local models
 served by **LM Studio** — with OCR for the pages that need it.
 
